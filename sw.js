@@ -1,5 +1,5 @@
 /* 卫生学一遍过 Service Worker：只缓存静态壳，不缓存登录/内容/同步 API */
-const VERSION = 'hyg-shell-202612301205';
+const VERSION = 'hyg-shell-202612301906';
 const SHELL_CACHE = VERSION + '-shell';
 const PRECACHE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
